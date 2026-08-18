@@ -22,6 +22,7 @@ Use these **server-side libraries** for sending web push notifications (or autom
 You can also use the [REST API](https://pushpad.xyz/docs/rest_api) directly:
 
 - [pushpad-openapi](https://github.com/pushpad/pushpad-openapi) – OpenAPI specification for the Pushpad API
+- [pushpad-mcp](https://github.com/pushpad/pushpad-mcp) – MCP server for interacting with the Pushpad API using AI agents
 
 If you are looking for the **client-side libraries** to collect push subscribers, please see the [JavaScript SDK docs](https://pushpad.xyz/docs/javascript_sdk_reference).
 
