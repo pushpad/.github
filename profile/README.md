@@ -18,6 +18,7 @@ Use these **server-side libraries** for sending web push notifications (or autom
 - [pushpad-python](https://github.com/pushpad/pushpad-python) – Python library for the Pushpad API
 - [pushpad-java](https://github.com/pushpad/pushpad-java) – Java library for the Pushpad API
 - [pushpad-go](https://github.com/pushpad/pushpad-go) – Go library for the Pushpad API
+- [pushpad-rust](https://github.com/pushpad/pushpad-rust) – Rust library for the Pushpad API
 
 You can also use the [REST API](https://pushpad.xyz/docs/rest_api) directly:
 
